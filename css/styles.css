@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(104, 103, 103); 
+}
+
+#title {
+    color: black;
+    font-size: 1.7rem;
+    padding: 10px 10px 10px 0px;
+}
+
+#navbar {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.first-li {
+    padding: 0px 20px 10px 0;
+}
+
+ul {
+    margin-left: 30px;
+}
+
+ul li {
+    padding: 10px 20px 10px 0;
+}
+
+code{
+    display: block;
+    margin-left: 30px;
+    margin-right: 20px;
+    background-color: rgb(243, 243, 243);
+    padding: 20px 15px;
+    line-height: 2;
+}
+
+a {
+    padding: 10px 10px 10px 30px;
+    text-decoration: none;
+    color: rgb(104, 103, 103); 
+}
+
+P {
+    padding: 0 20px 10px;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid rgb(104, 103, 103); 
+    width: 95%;
+    margin: 0 5px 0 0;
+}
+
+#last_ruler {
+    padding-bottom: 10px;
+}
+
+/* CSS for laptops and desktops */
+@media screen and (min-width: 1024px) {
+
+    #navbar {
+        position: fixed; 
+        top: 0;            
+        left: 0;           
+        width: 300px;      
+        height: 100%;      
+        overflow-y: auto;  
+        border-right: 2px solid lightgray; 
+    }
+
+    #main-doc {
+        margin-left: 320px; 
+        padding: 20px;
+    }
+
+    #title {
+        padding: 20px 10px 20px 30px;
+    }
+}
